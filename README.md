@@ -1,11 +1,17 @@
 An advanced Android application designed to control LEGO Mindstorms EV3 robots using external Gamepads (Xbox, PlayStation, or generic HID controllers) via Bluetooth.
+
 ⚠️ DISCLAIMERS & WARNINGS
 PLEASE READ BEFORE USE:
 1.
+
 Hardware Risk: This app includes a "Raw Console" mode. Sending manual Hex commands to your EV3 can bypass firmware safety checks. We are not responsible for "bricked" EV3 bricks or burned-out motors caused by improper raw command usage.
+
 2.
+
 Safety: Always ensure your robot is on a raised stand or in an open area when first testing controls to prevent it from driving off tables or hitting obstacles.
+
 3.
+
 Experimental: This is a development tool. Connection stability may vary based on your Android device's Bluetooth hardware.
 ✨ Features
 •
@@ -18,16 +24,24 @@ Profile System: Save different motor configurations and sensitivity settings for
 Immersive UI: Edge-to-edge Compose UI with automatic system bar hiding and "Keep Screen On" support.
 •
 Raw Debugging: A dedicated terminal for sending direct Byte commands to the EV3 (Locked behind safety warnings).
+
+
 🚀 How to Use
+
 1. Requirements
 •
+
 LEGO Mindstorms EV3 (Firmware must have Bluetooth enabled).
 •
+
 Android Device (Android 8.0 or higher recommended).
 •
+
 Gamepad (Bluetooth or USB-OTG).
+
 2. Setup Procedure
 1.
+
 Pair Gamepad: Pair your controller to your Android phone via the system Bluetooth settings.
 2.
 Launch App: Open EV3 Remote Dev.
